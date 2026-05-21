@@ -1,5 +1,12 @@
+# Скомпилированные файлы
 bin/
 obj/
+Debug/
+Release/
+
+# Файлы пользователя
+*.user
+*.suo
+
+# Visual Studio
 .vs/
-*user/
-*suo/

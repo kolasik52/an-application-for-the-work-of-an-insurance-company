@@ -3,7 +3,7 @@
     public static class Config
     {
         // ИЗМЕНИТЕ ПОД ВАШУ БД!!!
-        public static string ConnectionString = "Host=localhost;Port=5432;Database=UP2;Username=postgres;Password=324571";
+        public static string ConnectionString = "Host=localhost;Port=5432;Database=UP2;Username=postgres;Password=yourpassword";
 
         public static User CurrentUser { get; set; }
 
